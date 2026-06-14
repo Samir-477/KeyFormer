@@ -8,7 +8,7 @@ KeyFormer v3 classifies users by analysing sequences of 64 consecutive keystroke
 
 | Metric | Score |
 |---|---|
-| Window-level test accuracy | **79.93%** |
+| Window-level test accuracy | **79.79%** |
 | User majority-vote accuracy | **100%** (148/148 users) |
 | User confidence-weighted vote | **100%** |
 | Best validation accuracy | **85.69%** |
